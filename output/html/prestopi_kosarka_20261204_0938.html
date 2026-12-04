@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KZS prestopi – 04.12.2026 09:38</title>
+<style>
+
+  :root {
+    --bg: #f6f3ee;
+    --ink: #1c1917;
+    --muted: #57534e;
+    --accent: #0f766e;
+    --card: #fffdf9;
+    --line: #e7e5e4;
+    --warn: #9a3412;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    background:
+      radial-gradient(circle at top left, #dceeea 0%, transparent 40%),
+      linear-gradient(180deg, #f6f3ee, #efe8df);
+    color: var(--ink);
+    line-height: 1.45;
+  }
+  main { max-width: 960px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 0 0 0.35rem; letter-spacing: -0.02em; }
+  h2 { font-size: 1.15rem; margin: 1.4rem 0 0.6rem; color: var(--accent); }
+  .sub { color: var(--muted); margin-bottom: 1.25rem; }
+  a { color: var(--accent); }
+  a.player {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  a.player:hover { color: #115e59; }
+  a.team {
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  a.team:hover { color: #115e59; }
+  .meta { color: var(--muted); font-size: 0.92em; }
+  .nav { margin-bottom: 1.25rem; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.9rem; }
+  .nav a { margin-right: 1rem; }
+  .badge {
+    display: inline-block;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    background: #ccfbf1;
+    color: #115e59;
+    padding: 0.15rem 0.4rem;
+    margin-right: 0.35rem;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 0.75rem;
+    margin: 1.25rem 0 2rem;
+  }
+  .stat {
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 0.9rem 1rem;
+  }
+  .stat b { display: block; font-size: 1.35rem; color: var(--accent); }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 1rem 1.1rem 0.4rem;
+    margin-bottom: 1rem;
+  }
+  section.warn { border-color: #fdba74; }
+  .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+  .filters button {
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    font-size: 0.82rem;
+    padding: 0.35rem 0.65rem;
+    border: 1px solid var(--line);
+    background: var(--card);
+    cursor: pointer;
+  }
+  .filters button.active { background: #ccfbf1; border-color: var(--accent); }
+  ul { padding-left: 1.1rem; margin: 0 0 1rem; }
+  li { margin: 0.45rem 0; }
+  .dry {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    padding: 0.6rem 0.8rem;
+    color: var(--warn);
+  }
+  footer { margin-top: 2rem; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="nav">
+    <a href="index.html">Domov</a>
+    <a href="spremembe.html">Spremembe</a>
+    <a href="iskanje.html">Iskanje</a>
+  </nav>
+  <h1>KZS – spremembe</h1>
+  <p class="sub">Generirano 04.12.2026 09:38</p>
+  
+  <div class="stats">
+    <div class="stat"><span>Ekipe</span><b>77</b></div>
+    <div class="stat"><span>Igralci</span><b>1349</b></div>
+    <div class="stat"><span>Spremembe</span><b>46</b></div>
+    <div class="stat"><span>Scrape napake</span><b>0</b></div>
+    <div class="stat"><span>Čas</span><b>204s</b></div>
+  </div>
+  <div class="filters" id="change-filters">
+    <button type="button" class="filter-btn active" data-filter="all">Vse</button><button type="button" class="filter-btn" data-filter="prestop">Prestopi</button><button type="button" class="filter-btn" data-filter="nov_igralec,nov_igralec_dvojna,dodatna_registracija">Novi / reg.</button><button type="button" class="filter-btn" data-filter="igralec_odsel">Odhodi</button><button type="button" class="filter-btn" data-filter="sprememba_trener,nov_trener_v_ekipo,trener_odsel_iz_ekipe">Trenerji</button>
+  </div>
+  
+  <div id="change-blocks">
+  <section class='change-block' data-filter='nov_igralec'><h2>Nov igralec (35)</h2><ul><li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/109614" target="_blank" rel="noopener">Cardell Cornelius Bailey Jr</a> → <a class="team" href="https://www.kzs.si/ekipa/18650?tekmovanje=608" target="_blank" rel="noopener" onclick="event.stopPropagation()">HOPSI POLZELA</a> <span class='meta'>(1. SKL OTP Banka)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/86063" target="_blank" rel="noopener">Andraž Toplišek</a> → <a class="team" href="https://www.kzs.si/ekipa/18652?tekmovanje=608" target="_blank" rel="noopener" onclick="event.stopPropagation()">ROGAŠKA</a> <span class='meta'>(1. SKL OTP Banka)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/48346" target="_blank" rel="noopener">Jakob Lovrenc Čebašek</a> → <a class="team" href="https://www.kzs.si/ekipa/18648?tekmovanje=608" target="_blank" rel="noopener" onclick="event.stopPropagation()">ŠENTJUR</a> <span class='meta'>(1. SKL OTP Banka)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/83629" target="_blank" rel="noopener">Timon Petrovič</a> → <a class="team" href="https://www.kzs.si/ekipa/18664?tekmovanje=609" target="_blank" rel="noopener" onclick="event.stopPropagation()">LEONE AJDOVŠČINA</a> <span class='meta'>(2. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/99469" target="_blank" rel="noopener">Teo Frangež</a> → <a class="team" href="https://www.kzs.si/ekipa/18668?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">BISTRICA KETY EMMI</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/84163" target="_blank" rel="noopener">Žiga Gajster</a> → <a class="team" href="https://www.kzs.si/ekipa/18668?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">BISTRICA KETY EMMI</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/84401" target="_blank" rel="noopener">Noman Budimlić</a> → <a class="team" href="https://www.kzs.si/ekipa/18669?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">CEDEVITA OLIMPIJA MLADI</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/48188" target="_blank" rel="noopener">Siniša Bilić</a> → <a class="team" href="https://www.kzs.si/ekipa/18671?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">ELEKTRA ŠOŠTANJ</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/48167" target="_blank" rel="noopener">Boris Bošnjak</a> → <a class="team" href="https://www.kzs.si/ekipa/18671?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">ELEKTRA ŠOŠTANJ</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/89139" target="_blank" rel="noopener">Bor Kugonič</a> → <a class="team" href="https://www.kzs.si/ekipa/18671?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">ELEKTRA ŠOŠTANJ</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/101236" target="_blank" rel="noopener">Žan Ravnikar</a> → <a class="team" href="https://www.kzs.si/ekipa/18671?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">ELEKTRA ŠOŠTANJ</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/49438" target="_blank" rel="noopener">Klemen Požin</a> → <a class="team" href="https://www.kzs.si/ekipa/18670?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">INNODULER KOROŠKA</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/87333" target="_blank" rel="noopener">Martin Žerjal</a> → <a class="team" href="https://www.kzs.si/ekipa/18680?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">KOPER</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/110062" target="_blank" rel="noopener">Vojin Šobotović</a> → <a class="team" href="https://www.kzs.si/ekipa/18681?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">LJUBLJANA</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/53323" target="_blank" rel="noopener">Matevž Gombač</a> → <a class="team" href="https://www.kzs.si/ekipa/18682?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">POSTOJNA</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/89470" target="_blank" rel="noopener">Tevž Bogataj</a> → <a class="team" href="https://www.kzs.si/ekipa/18684?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">STRAŽIŠČE KRANJ</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/87220" target="_blank" rel="noopener">Bor Kezele</a> → <a class="team" href="https://www.kzs.si/ekipa/18684?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">STRAŽIŠČE KRANJ</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/89231" target="_blank" rel="noopener">Sven Kozjek</a> → <a class="team" href="https://www.kzs.si/ekipa/18684?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">STRAŽIŠČE KRANJ</a> <span class='meta'>(3. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/109167" target="_blank" rel="noopener">Mihailo Andrić</a> → <a class="team" href="https://www.kzs.si/ekipa/19318?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">BBČ MARIBOR</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/85046" target="_blank" rel="noopener">Jurij Bratuša</a> → <a class="team" href="https://www.kzs.si/ekipa/19318?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">BBČ MARIBOR</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/49683" target="_blank" rel="noopener">Niko Ploj</a> → <a class="team" href="https://www.kzs.si/ekipa/19318?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">BBČ MARIBOR</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/83047" target="_blank" rel="noopener">Žiga Kastelic</a> → <a class="team" href="https://www.kzs.si/ekipa/19333?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">IVANČNA GORICA</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/93987" target="_blank" rel="noopener">Vid Virant</a> → <a class="team" href="https://www.kzs.si/ekipa/19333?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">IVANČNA GORICA</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/93986" target="_blank" rel="noopener">Urh Virant</a> → <a class="team" href="https://www.kzs.si/ekipa/19333?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">IVANČNA GORICA</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/54188" target="_blank" rel="noopener">Aljaž Žlajpah</a> → <a class="team" href="https://www.kzs.si/ekipa/19333?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">IVANČNA GORICA</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/89585" target="_blank" rel="noopener">Erik Žnidaršič</a> → <a class="team" href="https://www.kzs.si/ekipa/19333?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">IVANČNA GORICA</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/83252" target="_blank" rel="noopener">Domen Kopitar</a> → <a class="team" href="https://www.kzs.si/ekipa/19323?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">JANČE MLADI</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/87749" target="_blank" rel="noopener">Nejc Stržinar</a> → <a class="team" href="https://www.kzs.si/ekipa/19323?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">JANČE MLADI</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/52739" target="_blank" rel="noopener">Aleksander Gruborović</a> → <a class="team" href="https://www.kzs.si/ekipa/19327?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">KRAS</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/106736" target="_blank" rel="noopener">Besar Sulejmani</a> → <a class="team" href="https://www.kzs.si/ekipa/19328?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">KRŠKO</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/48428" target="_blank" rel="noopener">Žiga Doljak</a> → <a class="team" href="https://www.kzs.si/ekipa/19337?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">OPIKAR EVMA LOGATEC</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/100987" target="_blank" rel="noopener">Bojc Petkovšek</a> → <a class="team" href="https://www.kzs.si/ekipa/19338?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">ORLI POSTOJNA</a> <span class='meta'>(4. SKL moški)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/82815" target="_blank" rel="noopener">Lea Malik</a> → <a class="team" href="https://www.kzs.si/ekipa/18691?tekmovanje=612" target="_blank" rel="noopener" onclick="event.stopPropagation()">ILIRIJA</a> <span class='meta'>(1. SKL ženske)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/92216" target="_blank" rel="noopener">Hana Ravnikar</a> → <a class="team" href="https://www.kzs.si/ekipa/18694?tekmovanje=612" target="_blank" rel="noopener" onclick="event.stopPropagation()">MARIBOR</a> <span class='meta'>(1. SKL ženske)</span></li>
+<li><span class='badge'>Nov igralec</span> <a class="player" href="https://www.kzs.si/igralec/97172" target="_blank" rel="noopener">Julija Šlamberger</a> → <a class="team" href="https://www.kzs.si/ekipa/18694?tekmovanje=612" target="_blank" rel="noopener" onclick="event.stopPropagation()">MARIBOR</a> <span class='meta'>(1. SKL ženske)</span></li></ul></section><section class='change-block' data-filter='nov_igralec_dvojna'><h2>Nov igralec (dvojna reg.) (1)</h2><ul><li><span class='badge'>Nov igralec (dvojna reg.)</span> <a class="player" href="https://www.kzs.si/igralec/90007" target="_blank" rel="noopener">Shadu Odhiambo Lisec</a>: <a class="team" href="https://www.kzs.si/ekipa/18653?tekmovanje=608" target="_blank" rel="noopener" onclick="event.stopPropagation()">PERSPEKTIVA ILIRIJA</a> / <a class="team" href="https://www.kzs.si/ekipa/18679?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">JANČE ECP TACTICAL</a></li></ul></section><section class='change-block' data-filter='prestop'><h2>Prestop (1)</h2><ul><li><span class='badge'>Prestop</span> <a class="player" href="https://www.kzs.si/igralec/81340" target="_blank" rel="noopener">Nikel Pištoljevič</a>: <a class="team" href="https://www.kzs.si/ekipa/18683?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">MESARIJA PRUNK SEŽANA</a> <span class='meta'>(3. SKL moški)</span> → <a class="team" href="https://www.kzs.si/ekipa/18662?tekmovanje=609" target="_blank" rel="noopener" onclick="event.stopPropagation()">PORTOROŽ</a> <span class='meta'>(2. SKL moški)</span></li></ul></section><section class='change-block' data-filter='dodatna_registracija'><h2>Dodatna registracija (2)</h2><ul><li><span class='badge'>Dodatna registracija</span> <a class="player" href="https://www.kzs.si/igralec/91426" target="_blank" rel="noopener">Tim Grdadolnik</a>: + <a class="team" href="https://www.kzs.si/ekipa/19323?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">JANČE MLADI</a> <span class='meta'>(4. SKL moški)</span> (poleg <a class="team" href="https://www.kzs.si/ekipa/18679?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">JANČE ECP TACTICAL</a> <span class='meta'>(3. SKL moški)</span>)</li>
+<li><span class='badge'>Dodatna registracija</span> <a class="player" href="https://www.kzs.si/igralec/98046" target="_blank" rel="noopener">Žiga Kreslin</a>: + <a class="team" href="https://www.kzs.si/ekipa/19323?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">JANČE MLADI</a> <span class='meta'>(4. SKL moški)</span> (poleg <a class="team" href="https://www.kzs.si/ekipa/18679?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">JANČE ECP TACTICAL</a> <span class='meta'>(3. SKL moški)</span>)</li></ul></section><section class='change-block' data-filter='igralec_odsel'><h2>Igralec odšel (5)</h2><ul><li><span class='badge'>Igralec odšel</span> <a class="player" href="https://www.kzs.si/igralec/108723" target="_blank" rel="noopener">Osayimwen Olugbenga Benson Osifo</a> (prej: <a class="team" href="https://www.kzs.si/ekipa/18645?tekmovanje=608" target="_blank" rel="noopener" onclick="event.stopPropagation()">CEDEVITA OLIMPIJA</a>)</li>
+<li><span class='badge'>Igralec odšel</span> <a class="player" href="https://www.kzs.si/igralec/108843" target="_blank" rel="noopener">Jemel Rasheed Jones</a> (prej: <a class="team" href="https://www.kzs.si/ekipa/18653?tekmovanje=608" target="_blank" rel="noopener" onclick="event.stopPropagation()">PERSPEKTIVA ILIRIJA</a>)</li>
+<li><span class='badge'>Igralec odšel</span> <a class="player" href="https://www.kzs.si/igralec/85478" target="_blank" rel="noopener">Filip Lazarević</a> (prej: <a class="team" href="https://www.kzs.si/ekipa/18676?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">ATLAS VOJNIK</a>)</li>
+<li><span class='badge'>Igralec odšel</span> <a class="player" href="https://www.kzs.si/igralec/108660" target="_blank" rel="noopener">Nedim Tihak</a> (prej: <a class="team" href="https://www.kzs.si/ekipa/18671?tekmovanje=610" target="_blank" rel="noopener" onclick="event.stopPropagation()">ELEKTRA ŠOŠTANJ</a>)</li>
+<li><span class='badge'>Igralec odšel</span> <a class="player" href="https://www.kzs.si/igralec/54208" target="_blank" rel="noopener">Žiga Šturm</a> (prej: <a class="team" href="https://www.kzs.si/ekipa/19338?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">ORLI POSTOJNA</a>)</li></ul></section><section class='change-block' data-filter='sprememba_trener'><h2>Sprememba trenerja (2)</h2><ul><li><span class='badge'>Sprememba trenerja</span> <a class="team" href="https://www.kzs.si/ekipa/18648?tekmovanje=608" target="_blank" rel="noopener" onclick="event.stopPropagation()">ŠENTJUR</a>: Gašper Škoberne → Sandi Čebular</li>
+<li><span class='badge'>Sprememba trenerja</span> <a class="team" href="https://www.kzs.si/ekipa/19340?tekmovanje=611" target="_blank" rel="noopener" onclick="event.stopPropagation()">RAMI ŽALEC</a>: Blaž Ramšak → Ana Maria Mitrović Ramšak</li></ul></section>
+  </div>
+  <footer>
+    <a href="spremembe.html">← Spremembe</a> · <a href="iskanje.html">Iskanje</a>
+  </footer>
+</main>
+<script>
+(function() {
+  const btns = document.querySelectorAll('#change-filters .filter-btn');
+  const blocks = document.querySelectorAll('.change-block');
+  btns.forEach(btn => btn.addEventListener('click', () => {
+    btns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const keys = (btn.getAttribute('data-filter') || 'all').split(',');
+    blocks.forEach(block => {
+      const t = block.getAttribute('data-filter');
+      block.style.display = (keys[0] === 'all' || keys.includes(t)) ? '' : 'none';
+    });
+  }));
+})();
+</script>
+</body>
+</html>
