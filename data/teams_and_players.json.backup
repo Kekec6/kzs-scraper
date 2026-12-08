@@ -62,11 +62,6 @@
                     "link": "https://www.kzs.si/igralec/81019"
                 },
                 {
-                    "name": "Osayimwen Olugbenga Benson Osifo",
-                    "player_id": "108723",
-                    "link": "https://www.kzs.si/igralec/108723"
-                },
-                {
                     "name": "Rok Radović",
                     "player_id": "52850",
                     "link": "https://www.kzs.si/igralec/52850"
@@ -380,6 +375,11 @@
             "competition_id": "608",
             "players": [
                 {
+                    "name": "Cardell Cornelius Bailey Jr",
+                    "player_id": "109614",
+                    "link": "https://www.kzs.si/igralec/109614"
+                },
+                {
                     "name": "Nejc Barič",
                     "player_id": "49928",
                     "link": "https://www.kzs.si/igralec/49928"
@@ -440,14 +440,14 @@
                     "link": "https://www.kzs.si/igralec/93295"
                 },
                 {
-                    "name": "Luka Razdevšek",
-                    "player_id": "93924",
-                    "link": "https://www.kzs.si/igralec/93924"
-                },
-                {
                     "name": "Filip Razdevšek",
                     "player_id": "82810",
                     "link": "https://www.kzs.si/igralec/82810"
+                },
+                {
+                    "name": "Luka Razdevšek",
+                    "player_id": "93924",
+                    "link": "https://www.kzs.si/igralec/93924"
                 },
                 {
                     "name": "Lovro Strnad",
@@ -701,11 +701,6 @@
                     "link": "https://www.kzs.si/igralec/81449"
                 },
                 {
-                    "name": "Jemel Rasheed Jones",
-                    "player_id": "108843",
-                    "link": "https://www.kzs.si/igralec/108843"
-                },
-                {
                     "name": "Gaber Kisin",
                     "player_id": "86134",
                     "link": "https://www.kzs.si/igralec/86134"
@@ -714,6 +709,11 @@
                     "name": "Kristjan - Željko Kovačević",
                     "player_id": "87936",
                     "link": "https://www.kzs.si/igralec/87936"
+                },
+                {
+                    "name": "Shadu Odhiambo Lisec",
+                    "player_id": "90007",
+                    "link": "https://www.kzs.si/igralec/90007"
                 },
                 {
                     "name": "Edo Murić",
@@ -816,6 +816,11 @@
                     "name": "Aljaž Toplišek",
                     "player_id": "84168",
                     "link": "https://www.kzs.si/igralec/84168"
+                },
+                {
+                    "name": "Andraž Toplišek",
+                    "player_id": "86063",
+                    "link": "https://www.kzs.si/igralec/86063"
                 }
             ],
             "coach": {
@@ -927,6 +932,11 @@
             "competition_id": "608",
             "players": [
                 {
+                    "name": "Jakob Lovrenc Čebašek",
+                    "player_id": "48346",
+                    "link": "https://www.kzs.si/igralec/48346"
+                },
+                {
                     "name": "Jan Debelak",
                     "player_id": "89124",
                     "link": "https://www.kzs.si/igralec/89124"
@@ -1013,7 +1023,7 @@
                 }
             ],
             "coach": {
-                "name": "Gašper Škoberne",
+                "name": "Sandi Čebular",
                 "position": "Glavni trener"
             }
         }
@@ -1091,7 +1101,7 @@
                     "link": "https://www.kzs.si/igralec/86395"
                 },
                 {
-                    "name": "Miha Vašl",
+                    "name": "Miha Mihael Vašl",
                     "player_id": "48109",
                     "link": "https://www.kzs.si/igralec/48109"
                 },
@@ -1807,6 +1817,11 @@
                     "link": "https://www.kzs.si/igralec/48190"
                 },
                 {
+                    "name": "Timon Petrovič",
+                    "player_id": "83629",
+                    "link": "https://www.kzs.si/igralec/83629"
+                },
+                {
                     "name": "Timotej Pišot",
                     "player_id": "83248",
                     "link": "https://www.kzs.si/igralec/83248"
@@ -1889,6 +1904,11 @@
                     "link": "https://www.kzs.si/igralec/90880"
                 },
                 {
+                    "name": "Nikel Pištoljevič",
+                    "player_id": "81340",
+                    "link": "https://www.kzs.si/igralec/81340"
+                },
+                {
                     "name": "Matija Radanović",
                     "player_id": "50537",
                     "link": "https://www.kzs.si/igralec/50537"
@@ -1904,14 +1924,14 @@
                     "link": "https://www.kzs.si/igralec/85382"
                 },
                 {
-                    "name": "Vito Stanovnik",
-                    "player_id": "82583",
-                    "link": "https://www.kzs.si/igralec/82583"
-                },
-                {
                     "name": "Jure Stanovnik",
                     "player_id": "91923",
                     "link": "https://www.kzs.si/igralec/91923"
+                },
+                {
+                    "name": "Vito Stanovnik",
+                    "player_id": "82583",
+                    "link": "https://www.kzs.si/igralec/82583"
                 },
                 {
                     "name": "Amadej Štular",
@@ -2274,11 +2294,6 @@
                     "link": "https://www.kzs.si/igralec/79181"
                 },
                 {
-                    "name": "Filip Lazarević",
-                    "player_id": "85478",
-                    "link": "https://www.kzs.si/igralec/85478"
-                },
-                {
                     "name": "Jaka Potočnik",
                     "player_id": "50318",
                     "link": "https://www.kzs.si/igralec/50318"
@@ -2351,19 +2366,29 @@
                     "link": "https://www.kzs.si/igralec/97336"
                 },
                 {
+                    "name": "Teo Frangež",
+                    "player_id": "99469",
+                    "link": "https://www.kzs.si/igralec/99469"
+                },
+                {
+                    "name": "Žiga Gajster",
+                    "player_id": "84163",
+                    "link": "https://www.kzs.si/igralec/84163"
+                },
+                {
                     "name": "Jaka Holešek",
                     "player_id": "54254",
                     "link": "https://www.kzs.si/igralec/54254"
                 },
                 {
-                    "name": "Jakob Jurič",
-                    "player_id": "99471",
-                    "link": "https://www.kzs.si/igralec/99471"
-                },
-                {
                     "name": "Andraž Jurič",
                     "player_id": "89680",
                     "link": "https://www.kzs.si/igralec/89680"
+                },
+                {
+                    "name": "Jakob Jurič",
+                    "player_id": "99471",
+                    "link": "https://www.kzs.si/igralec/99471"
                 },
                 {
                     "name": "Jure Pelko",
@@ -2441,6 +2466,11 @@
                     "name": "Rian Budimlić",
                     "player_id": "86551",
                     "link": "https://www.kzs.si/igralec/86551"
+                },
+                {
+                    "name": "Noman Budimlić",
+                    "player_id": "84401",
+                    "link": "https://www.kzs.si/igralec/84401"
                 },
                 {
                     "name": "Miha Gole",
@@ -2525,6 +2555,16 @@
                     "link": "https://www.kzs.si/igralec/91889"
                 },
                 {
+                    "name": "Siniša Bilić",
+                    "player_id": "48188",
+                    "link": "https://www.kzs.si/igralec/48188"
+                },
+                {
+                    "name": "Boris Bošnjak",
+                    "player_id": "48167",
+                    "link": "https://www.kzs.si/igralec/48167"
+                },
+                {
                     "name": "Enes Gutić",
                     "player_id": "51376",
                     "link": "https://www.kzs.si/igralec/51376"
@@ -2560,6 +2600,11 @@
                     "link": "https://www.kzs.si/igralec/49900"
                 },
                 {
+                    "name": "Bor Kugonič",
+                    "player_id": "89139",
+                    "link": "https://www.kzs.si/igralec/89139"
+                },
+                {
                     "name": "Tit Maličević",
                     "player_id": "87343",
                     "link": "https://www.kzs.si/igralec/87343"
@@ -2580,9 +2625,9 @@
                     "link": "https://www.kzs.si/igralec/93295"
                 },
                 {
-                    "name": "Tjaž Tajnik",
-                    "player_id": "94021",
-                    "link": "https://www.kzs.si/igralec/94021"
+                    "name": "Žan Ravnikar",
+                    "player_id": "101236",
+                    "link": "https://www.kzs.si/igralec/101236"
                 },
                 {
                     "name": "Jaka Tajnik",
@@ -2590,9 +2635,9 @@
                     "link": "https://www.kzs.si/igralec/94020"
                 },
                 {
-                    "name": "Nedim Tihak",
-                    "player_id": "108660",
-                    "link": "https://www.kzs.si/igralec/108660"
+                    "name": "Tjaž Tajnik",
+                    "player_id": "94021",
+                    "link": "https://www.kzs.si/igralec/94021"
                 },
                 {
                     "name": "Nik Tovornik",
@@ -2764,6 +2809,11 @@
                     "link": "https://www.kzs.si/igralec/93102"
                 },
                 {
+                    "name": "Klemen Požin",
+                    "player_id": "49438",
+                    "link": "https://www.kzs.si/igralec/49438"
+                },
+                {
                     "name": "Igor Spasojević",
                     "player_id": "101541",
                     "link": "https://www.kzs.si/igralec/101541"
@@ -2859,6 +2909,11 @@
                     "name": "Danijel Lipovac",
                     "player_id": "89863",
                     "link": "https://www.kzs.si/igralec/89863"
+                },
+                {
+                    "name": "Shadu Odhiambo Lisec",
+                    "player_id": "90007",
+                    "link": "https://www.kzs.si/igralec/90007"
                 },
                 {
                     "name": "Dejan Milašinović",
@@ -3078,6 +3133,11 @@
                     "name": "Anže Vinazza",
                     "player_id": "49295",
                     "link": "https://www.kzs.si/igralec/49295"
+                },
+                {
+                    "name": "Martin Žerjal",
+                    "player_id": "87333",
+                    "link": "https://www.kzs.si/igralec/87333"
                 }
             ],
             "coach": {
@@ -3346,14 +3406,14 @@
                     "link": "https://www.kzs.si/igralec/80675"
                 },
                 {
-                    "name": "Nik Krajnčič",
-                    "player_id": "87855",
-                    "link": "https://www.kzs.si/igralec/87855"
-                },
-                {
                     "name": "Gal Krajnčič",
                     "player_id": "87856",
                     "link": "https://www.kzs.si/igralec/87856"
+                },
+                {
+                    "name": "Nik Krajnčič",
+                    "player_id": "87855",
+                    "link": "https://www.kzs.si/igralec/87855"
                 },
                 {
                     "name": "Aleksandar Marković",
@@ -3379,6 +3439,11 @@
                     "name": "Adnan Šljivar",
                     "player_id": "87441",
                     "link": "https://www.kzs.si/igralec/87441"
+                },
+                {
+                    "name": "Vojin Šobotović",
+                    "player_id": "110062",
+                    "link": "https://www.kzs.si/igralec/110062"
                 },
                 {
                     "name": "Tom Vlachy",
@@ -3461,11 +3526,6 @@
                     "name": "Andrej Pandža",
                     "player_id": "82929",
                     "link": "https://www.kzs.si/igralec/82929"
-                },
-                {
-                    "name": "Nikel Pištoljevič",
-                    "player_id": "81340",
-                    "link": "https://www.kzs.si/igralec/81340"
                 },
                 {
                     "name": "Tadej Tominc",
@@ -3602,6 +3662,11 @@
                     "link": "https://www.kzs.si/igralec/54595"
                 },
                 {
+                    "name": "Matevž Gombač",
+                    "player_id": "53323",
+                    "link": "https://www.kzs.si/igralec/53323"
+                },
+                {
                     "name": "Nick Hočevar",
                     "player_id": "89187",
                     "link": "https://www.kzs.si/igralec/89187"
@@ -3689,6 +3754,11 @@
             "competition_id": "610",
             "players": [
                 {
+                    "name": "Tevž Bogataj",
+                    "player_id": "89470",
+                    "link": "https://www.kzs.si/igralec/89470"
+                },
+                {
                     "name": "Nejc Čuk",
                     "player_id": "80024",
                     "link": "https://www.kzs.si/igralec/80024"
@@ -3717,6 +3787,16 @@
                     "name": "Lukas Kalinšek - Likozar",
                     "player_id": "87268",
                     "link": "https://www.kzs.si/igralec/87268"
+                },
+                {
+                    "name": "Bor Kezele",
+                    "player_id": "87220",
+                    "link": "https://www.kzs.si/igralec/87220"
+                },
+                {
+                    "name": "Sven Kozjek",
+                    "player_id": "89231",
+                    "link": "https://www.kzs.si/igralec/89231"
                 },
                 {
                     "name": "Vid Mesec",
@@ -4206,9 +4286,19 @@
             "competition_id": "611",
             "players": [
                 {
+                    "name": "Mihailo Andrić",
+                    "player_id": "109167",
+                    "link": "https://www.kzs.si/igralec/109167"
+                },
+                {
                     "name": "Valentin Audič Kovačič",
                     "player_id": "93383",
                     "link": "https://www.kzs.si/igralec/93383"
+                },
+                {
+                    "name": "Jurij Bratuša",
+                    "player_id": "85046",
+                    "link": "https://www.kzs.si/igralec/85046"
                 },
                 {
                     "name": "Maj Bruderman",
@@ -4259,6 +4349,11 @@
                     "name": "Luka Krajnc",
                     "player_id": "91045",
                     "link": "https://www.kzs.si/igralec/91045"
+                },
+                {
+                    "name": "Niko Ploj",
+                    "player_id": "49683",
+                    "link": "https://www.kzs.si/igralec/49683"
                 },
                 {
                     "name": "Filip Podjavoršek",
@@ -4627,7 +4722,7 @@
                     "link": "https://www.kzs.si/igralec/49983"
                 },
                 {
-                    "name": "Lazar Tanasijevič",
+                    "name": "Lazar Tanasijević",
                     "player_id": "81688",
                     "link": "https://www.kzs.si/igralec/81688"
                 },
@@ -5047,14 +5142,19 @@
                     "link": "https://www.kzs.si/igralec/90658"
                 },
                 {
+                    "name": "Anže Jerman",
+                    "player_id": "80611",
+                    "link": "https://www.kzs.si/igralec/80611"
+                },
+                {
                     "name": "Gorazd Jerman",
                     "player_id": "83050",
                     "link": "https://www.kzs.si/igralec/83050"
                 },
                 {
-                    "name": "Anže Jerman",
-                    "player_id": "80611",
-                    "link": "https://www.kzs.si/igralec/80611"
+                    "name": "Žiga Kastelic",
+                    "player_id": "83047",
+                    "link": "https://www.kzs.si/igralec/83047"
                 },
                 {
                     "name": "Žiga Klemenčič",
@@ -5100,6 +5200,26 @@
                     "name": "Gregor Rus",
                     "player_id": "80614",
                     "link": "https://www.kzs.si/igralec/80614"
+                },
+                {
+                    "name": "Vid Virant",
+                    "player_id": "93987",
+                    "link": "https://www.kzs.si/igralec/93987"
+                },
+                {
+                    "name": "Urh Virant",
+                    "player_id": "93986",
+                    "link": "https://www.kzs.si/igralec/93986"
+                },
+                {
+                    "name": "Aljaž Žlajpah",
+                    "player_id": "54188",
+                    "link": "https://www.kzs.si/igralec/54188"
+                },
+                {
+                    "name": "Erik Žnidaršič",
+                    "player_id": "89585",
+                    "link": "https://www.kzs.si/igralec/89585"
                 }
             ],
             "coach": {
@@ -5149,6 +5269,11 @@
                     "link": "https://www.kzs.si/igralec/92530"
                 },
                 {
+                    "name": "Tim Grdadolnik",
+                    "player_id": "91426",
+                    "link": "https://www.kzs.si/igralec/91426"
+                },
+                {
                     "name": "Gal Guček",
                     "player_id": "91029",
                     "link": "https://www.kzs.si/igralec/91029"
@@ -5167,6 +5292,16 @@
                     "name": "Oskar Jan",
                     "player_id": "88251",
                     "link": "https://www.kzs.si/igralec/88251"
+                },
+                {
+                    "name": "Domen Kopitar",
+                    "player_id": "83252",
+                    "link": "https://www.kzs.si/igralec/83252"
+                },
+                {
+                    "name": "Žiga Kreslin",
+                    "player_id": "98046",
+                    "link": "https://www.kzs.si/igralec/98046"
                 },
                 {
                     "name": "Taid Ljubijankić",
@@ -5197,6 +5332,11 @@
                     "name": "Aljaž Robič",
                     "player_id": "99655",
                     "link": "https://www.kzs.si/igralec/99655"
+                },
+                {
+                    "name": "Nejc Stržinar",
+                    "player_id": "87749",
+                    "link": "https://www.kzs.si/igralec/87749"
                 }
             ],
             "coach": {
@@ -5763,6 +5903,11 @@
                     "link": "https://www.kzs.si/igralec/85363"
                 },
                 {
+                    "name": "Aleksander Gruborović",
+                    "player_id": "52739",
+                    "link": "https://www.kzs.si/igralec/52739"
+                },
+                {
                     "name": "Žiga Ipavec",
                     "player_id": "87240",
                     "link": "https://www.kzs.si/igralec/87240"
@@ -5865,14 +6010,14 @@
                     "link": "https://www.kzs.si/igralec/94170"
                 },
                 {
-                    "name": "Vito An Krošelj",
-                    "player_id": "55924",
-                    "link": "https://www.kzs.si/igralec/55924"
-                },
-                {
                     "name": "Dominik Krošelj",
                     "player_id": "94412",
                     "link": "https://www.kzs.si/igralec/94412"
+                },
+                {
+                    "name": "Vito An Krošelj",
+                    "player_id": "55924",
+                    "link": "https://www.kzs.si/igralec/55924"
                 },
                 {
                     "name": "David Lužar",
@@ -5913,6 +6058,11 @@
                     "name": "Gregor Stergar",
                     "player_id": "52124",
                     "link": "https://www.kzs.si/igralec/52124"
+                },
+                {
+                    "name": "Besar Sulejmani",
+                    "player_id": "106736",
+                    "link": "https://www.kzs.si/igralec/106736"
                 },
                 {
                     "name": "Jani Žibert",
@@ -6176,6 +6326,11 @@
                     "link": "https://www.kzs.si/igralec/89295"
                 },
                 {
+                    "name": "Žiga Doljak",
+                    "player_id": "48428",
+                    "link": "https://www.kzs.si/igralec/48428"
+                },
+                {
                     "name": "Žan Gnezda",
                     "player_id": "82832",
                     "link": "https://www.kzs.si/igralec/82832"
@@ -6308,6 +6463,11 @@
                     "link": "https://www.kzs.si/igralec/97630"
                 },
                 {
+                    "name": "Bojc Petkovšek",
+                    "player_id": "100987",
+                    "link": "https://www.kzs.si/igralec/100987"
+                },
+                {
                     "name": "Vid Pivk",
                     "player_id": "79128",
                     "link": "https://www.kzs.si/igralec/79128"
@@ -6323,24 +6483,19 @@
                     "link": "https://www.kzs.si/igralec/84100"
                 },
                 {
-                    "name": "Tilen Šantelj",
-                    "player_id": "84090",
-                    "link": "https://www.kzs.si/igralec/84090"
-                },
-                {
                     "name": "Mark Šantelj",
                     "player_id": "92088",
                     "link": "https://www.kzs.si/igralec/92088"
                 },
                 {
+                    "name": "Tilen Šantelj",
+                    "player_id": "84090",
+                    "link": "https://www.kzs.si/igralec/84090"
+                },
+                {
                     "name": "Tijan Sašić",
                     "player_id": "91311",
                     "link": "https://www.kzs.si/igralec/91311"
-                },
-                {
-                    "name": "Žiga Šturm",
-                    "player_id": "54208",
-                    "link": "https://www.kzs.si/igralec/54208"
                 },
                 {
                     "name": "Jan Šturman",
@@ -6712,7 +6867,7 @@
                 }
             ],
             "coach": {
-                "name": "Blaž Ramšak",
+                "name": "Ana Maria Mitrović Ramšak",
                 "position": "Glavni trener"
             }
         },
@@ -7148,6 +7303,11 @@
                     "link": "https://www.kzs.si/igralec/84151"
                 },
                 {
+                    "name": "Lea Malik",
+                    "player_id": "82815",
+                    "link": "https://www.kzs.si/igralec/82815"
+                },
+                {
                     "name": "Laura Medeot",
                     "player_id": "97471",
                     "link": "https://www.kzs.si/igralec/97471"
@@ -7372,9 +7532,19 @@
                     "link": "https://www.kzs.si/igralec/106572"
                 },
                 {
+                    "name": "Hana Ravnikar",
+                    "player_id": "92216",
+                    "link": "https://www.kzs.si/igralec/92216"
+                },
+                {
                     "name": "Tajra Ribič",
                     "player_id": "97102",
                     "link": "https://www.kzs.si/igralec/97102"
+                },
+                {
+                    "name": "Julija Šlamberger",
+                    "player_id": "97172",
+                    "link": "https://www.kzs.si/igralec/97172"
                 },
                 {
                     "name": "Aneja Stojko",
