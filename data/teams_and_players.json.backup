@@ -2677,6 +2677,11 @@
                     "link": "https://www.kzs.si/igralec/53737"
                 },
                 {
+                    "name": "Andraž Kovačič",
+                    "player_id": "84608",
+                    "link": "https://www.kzs.si/igralec/84608"
+                },
+                {
                     "name": "Tilen Lapi",
                     "player_id": "53723",
                     "link": "https://www.kzs.si/igralec/53723"
@@ -3508,14 +3513,14 @@
                     "link": "https://www.kzs.si/igralec/53758"
                 },
                 {
-                    "name": "Filip Mugoša",
-                    "player_id": "78997",
-                    "link": "https://www.kzs.si/igralec/78997"
-                },
-                {
                     "name": "Rok Mugoša",
                     "player_id": "80734",
                     "link": "https://www.kzs.si/igralec/80734"
+                },
+                {
+                    "name": "Filip Mugoša",
+                    "player_id": "78997",
+                    "link": "https://www.kzs.si/igralec/78997"
                 },
                 {
                     "name": "Nejc Ozbič",
@@ -3526,6 +3531,11 @@
                     "name": "Andrej Pandža",
                     "player_id": "82929",
                     "link": "https://www.kzs.si/igralec/82929"
+                },
+                {
+                    "name": "Žiga Šturm",
+                    "player_id": "54208",
+                    "link": "https://www.kzs.si/igralec/54208"
                 },
                 {
                     "name": "Tadej Tominc",
@@ -4006,6 +4016,11 @@
                     "name": "Luka Marković",
                     "player_id": "52973",
                     "link": "https://www.kzs.si/igralec/52973"
+                },
+                {
+                    "name": "Tjaš Novak",
+                    "player_id": "83609",
+                    "link": "https://www.kzs.si/igralec/83609"
                 },
                 {
                     "name": "Žan Ocvirk",
@@ -5702,6 +5717,11 @@
             "competition_id": "611",
             "players": [
                 {
+                    "name": "Strahinja Crnogorac",
+                    "player_id": "109350",
+                    "link": "https://www.kzs.si/igralec/109350"
+                },
+                {
                     "name": "Oskar Dulič",
                     "player_id": "89498",
                     "link": "https://www.kzs.si/igralec/89498"
@@ -6428,6 +6448,11 @@
                     "link": "https://www.kzs.si/igralec/49988"
                 },
                 {
+                    "name": "Gregor Jakhel Kolarević",
+                    "player_id": "48115",
+                    "link": "https://www.kzs.si/igralec/48115"
+                },
+                {
                     "name": "Andrej Kobal",
                     "player_id": "99486",
                     "link": "https://www.kzs.si/igralec/99486"
@@ -6483,14 +6508,14 @@
                     "link": "https://www.kzs.si/igralec/84100"
                 },
                 {
-                    "name": "Mark Šantelj",
-                    "player_id": "92088",
-                    "link": "https://www.kzs.si/igralec/92088"
-                },
-                {
                     "name": "Tilen Šantelj",
                     "player_id": "84090",
                     "link": "https://www.kzs.si/igralec/84090"
+                },
+                {
+                    "name": "Mark Šantelj",
+                    "player_id": "92088",
+                    "link": "https://www.kzs.si/igralec/92088"
                 },
                 {
                     "name": "Tijan Sašić",
